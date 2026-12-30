@@ -1,11 +1,4 @@
-[
-  {
-    "id": 1,
-    "sender": "hr@company.com",
-    "subject": "Interview",
-    "body": "Confirm availability",
-    "label": "important"
-  },
+
   {
     "id": 2,
     "sender": "promo@shop.com",
